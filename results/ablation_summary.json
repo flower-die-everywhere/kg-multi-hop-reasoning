@@ -1,0 +1,38 @@
+[
+  {
+    "Hits@1": 0.0252,
+    "Hits@5": 0.1102,
+    "Recall": 1.0,
+    "avg_nodes": 228.5,
+    "avg_candidates": 40.3,
+    "n_query": 635,
+    "配置": "本文混合框架"
+  },
+  {
+    "Hits@1": 0.0126,
+    "Hits@5": 0.1024,
+    "Recall": 1.0,
+    "avg_nodes": 228.5,
+    "avg_candidates": 40.3,
+    "n_query": 635,
+    "配置": "去遗传优化"
+  },
+  {
+    "Hits@1": 0.0079,
+    "Hits@5": 0.085,
+    "Recall": 1.0,
+    "avg_nodes": 228.5,
+    "avg_candidates": 40.3,
+    "n_query": 635,
+    "配置": "去检索校验"
+  },
+  {
+    "Hits@1": 0.0016,
+    "Hits@5": 0.1795,
+    "Recall": 0.8992,
+    "avg_nodes": 171.8,
+    "avg_candidates": 19.5,
+    "n_query": 635,
+    "配置": "纯 MCTS 基线"
+  }
+]
