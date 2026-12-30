@@ -1,0 +1,14 @@
+# 核心离线演示（必装）
+numpy>=1.24
+networkx>=3.0
+
+# 系统演示（后端 / 前端，可选）
+fastapi>=0.110
+uvicorn>=0.27
+streamlit>=1.30
+requests>=2.28
+
+# 接入真实嵌入模型 / 联合训练（可选）
+# torch>=2.0
+# sentence-transformers>=2.2
+# scikit-learn>=1.3
